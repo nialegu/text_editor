@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SquareButton">  <!-- Имя стиля, как класс -->
+        <item name="android:layout_width">30dp</item>  <!-- Ширина квадрата -->
+        <item name="android:layout_height">30dp</item>  <!-- Высота квадрата -->
+        <item name="android:layout_margin">8dp</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:insetTop">0dp</item>  <!-- Убирает внутренние отступы, чтобы не искажать квадрат -->
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+    </style>
+    <style name="BigSquareButton">
+        <item name="android:layout_width">48dp</item>  <!-- Ширина квадрата -->
+        <item name="android:layout_height">48dp</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:insetTop">0dp</item>  <!-- Убирает внутренние отступы, чтобы не искажать квадрат -->
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:paddingHorizontal">4dp</item>
+        <item name="android:textColor">@color/black</item>
+        <!--        <item name="android:layout_marginHorizontal">8dp</item>-->
+    </style>
+    <style name="UniformSquareButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">48dp</item>  <!-- Одинаковый размер для всех -->
+        <item name="android:layout_height">48dp</item>
+        <item name="android:insetTop">0dp</item>  <!-- Убираем insets для равенства -->
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="backgroundTint">@null</item>  <!-- Чистый фон -->
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:background">#FFCCCCCC</item>
+        <item name="android:layout_margin">8dp</item>
+    </style>
+</resources>
